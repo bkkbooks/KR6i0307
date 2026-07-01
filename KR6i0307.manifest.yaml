@@ -1,0 +1,180 @@
+canonical_identifier: bkk:krp/KR6i0307/v1
+canonical_location: https://kanripo.org/bkk/KR6i0307/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 金光明經文句記
+  identifiers:
+    alt_id:
+    - T39n1786
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T39/T39n1786.xml
+    old_id: T39n1786
+  edition:
+    short: bkk
+editions:
+- short: 甲
+  label: 甲
+  source_xml_id: wit1
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: 乙
+  label: 乙
+  source_xml_id: wit4
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0307_000.yaml, hash: 'sha256:0b8e2bfaf3450d9bae8095e5fefd67f5f1da4ba0ef301e714a3f9244b96bd1c3'}
+  - {seq: 2, filename: KR6i0307_002.yaml, hash: 'sha256:53f68264b381082110207ed6d1fac881170208f7fb457b9b52e3a4cc8c649c1c'}
+  - {seq: 3, filename: KR6i0307_003.yaml, hash: 'sha256:a502a222335465b1bce89dc18d8e584dd6aa75be447a7cf681e2afb5169ae668'}
+  - {seq: 4, filename: KR6i0307_004.yaml, hash: 'sha256:4a8e9d97964886757a16a73e9d6027b43f2a534303e79e20de150dd638090d6b'}
+  - {seq: 5, filename: KR6i0307_005.yaml, hash: 'sha256:d929143ca7274fae452d41f8c9c3ed8114e0180d8ebaab3d175ca551d06ec56a'}
+  - {seq: 6, filename: KR6i0307_006.yaml, hash: 'sha256:67fa206161a3216448b44d971e1dc52df7ee4952274a73236df7eea4436a7963'}
+  - {seq: 7, filename: KR6i0307_007.yaml, hash: 'sha256:43de13c946d507852e96ea6bc5b68b26af7d5d6af19cbae73efe518addcfed19'}
+  - {seq: 8, filename: KR6i0307_008.yaml, hash: 'sha256:bd6c113c7bb581181ddf461fee12a05b96016fdf44cc1456e35cb11fe9bfdc25'}
+  - {seq: 9, filename: KR6i0307_009.yaml, hash: 'sha256:e722f1b31dfb51b122b501cfec29c70fc9934ca02d4000cae06fad1b46c67604'}
+  - {seq: 10, filename: KR6i0307_010.yaml, hash: 'sha256:31c84cd9535d63ebc11d10370d3944e9ed2f9f18971e52850095bac40bc8ca17'}
+  - {seq: 11, filename: KR6i0307_011.yaml, hash: 'sha256:f4c73b66aeadaa28d7f01d65b4fbe0970cec27ad544ae53ef1e7d2c889f437ef'}
+  - {seq: 12, filename: KR6i0307_012.yaml, hash: 'sha256:91fc8b328597ac30a2f241375f7c4a2b5cbcb8f6211458ea53cc46390c373082'}
+  - {seq: 13, filename: KR6i0307_013.yaml, hash: 'sha256:df52e3164f6221f4c11a7aaf60910b92ff9d8d2444a0128d4c665543ee73c05c'}
+  markers:
+  - {seq: 2, role: markers, filename: assets/KR6i0307_002.markers.yaml, hash: 'sha256:6b0b62ae11ac79b96e08d929206aa88c6ef513405fc15083e6cfb215c0cf5919'}
+  - {seq: 3, role: markers, filename: assets/KR6i0307_003.markers.yaml, hash: 'sha256:3bd6a3c9defaff321dc6541879ba5fd6db08e5759b23e82f3439d55e377e23b4'}
+  - {seq: 4, role: markers, filename: assets/KR6i0307_004.markers.yaml, hash: 'sha256:9c5255512e3aceb734600276e6edfb03b580947738e9439062c0ecfbbcfb3d54'}
+  - {seq: 5, role: markers, filename: assets/KR6i0307_005.markers.yaml, hash: 'sha256:40188b1f50ba38c52357c5d27285f3f396eedb62da397bca64d6d3883145864f'}
+  - {seq: 6, role: markers, filename: assets/KR6i0307_006.markers.yaml, hash: 'sha256:e6308be2612207d87f8cc35918ca6e1c57f38e0f9ca75ec71c8bdc642150d0a1'}
+  - {seq: 7, role: markers, filename: assets/KR6i0307_007.markers.yaml, hash: 'sha256:40435b966687a99b41a1dc08c4e25c56958174d71b67acbcea132f9c1f6524ee'}
+  - {seq: 8, role: markers, filename: assets/KR6i0307_008.markers.yaml, hash: 'sha256:03b79811620a4f80607ee3aed10de1e169161af027b8ec2fba5fc7d051acfd43'}
+  - {seq: 9, role: markers, filename: assets/KR6i0307_009.markers.yaml, hash: 'sha256:4034b540d7598bd7647de5fc5d750ec8e92a04c8a096bbb0fcedda24595fdd4c'}
+  - {seq: 10, role: markers, filename: assets/KR6i0307_010.markers.yaml, hash: 'sha256:72ca7be13c0b08c7b5bb634da6d50c66b67246301fe3e5ef637dfc6415fbb205'}
+  - {seq: 11, role: markers, filename: assets/KR6i0307_011.markers.yaml, hash: 'sha256:c287984122f3cd2881502103a5695356c0a6a72e48a59811d101106c5ab7bdae'}
+  - {seq: 12, role: markers, filename: assets/KR6i0307_012.markers.yaml, hash: 'sha256:37c5acf2b1701682c5431ad870f6328452f720c3d05946207c316e131442fe0b'}
+  - {seq: 13, role: markers, filename: assets/KR6i0307_013.markers.yaml, hash: 'sha256:99fefb34f5b5ac455874010fff87ecbce4d45167158ce6c16486d652cae5e4c0'}
+table_of_contents:
+- ref:
+    seq: 2
+    marker_id: KR6i0307_T_001a-juan-start
+    span:
+    - body
+    - 0
+    - 8972
+  label: 金光明經文句記卷第一上
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6i0307_T_001b-juan-start
+    span:
+    - body
+    - 0
+    - 9946
+  label: 金光明經文句記卷第一下
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6i0307_T_002a-juan-start
+    span:
+    - body
+    - 0
+    - 9236
+  label: 金光明經文句記卷第二上
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6i0307_T_002b-juan-start
+    span:
+    - body
+    - 0
+    - 10233
+  label: 金光明經文句記卷第二下
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6i0307_T_003a-juan-start
+    span:
+    - body
+    - 0
+    - 10295
+  label: 金光明經文句記卷第三上
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6i0307_T_003b-juan-start
+    span:
+    - body
+    - 0
+    - 12287
+  label: 金光明經文句記卷第三下
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6i0307_T_004a-juan-start
+    span:
+    - body
+    - 0
+    - 8526
+  label: 金光明經文句記卷第四上
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6i0307_T_004b-juan-start
+    span:
+    - body
+    - 0
+    - 9725
+  label: 金光明經文句記卷第四下
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6i0307_T_005a-juan-start
+    span:
+    - body
+    - 0
+    - 10205
+  label: 金光明經文句記卷第五上
+  type: juan
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6i0307_T_005b-juan-start
+    span:
+    - body
+    - 0
+    - 6722
+  label: 金光明經文句記卷第五下
+  type: juan
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6i0307_T_006a-juan-start
+    span:
+    - body
+    - 0
+    - 7655
+  label: 金光明經文句記卷第六上
+  type: juan
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6i0307_T_006b-juan-start
+    span:
+    - body
+    - 0
+    - 7370
+  label: 金光明經文句記卷第六下
+  type: juan
+  level: 1
+hash: sha256:1fe62ec09f12c43964792a68aaf11f9bbe3ee34486bb8634121ad675d29de27a
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

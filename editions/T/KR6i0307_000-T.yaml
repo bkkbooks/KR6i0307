@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6i0307/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金光明經文句記
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T39/T39n1786.xml
+    old_id: T39n1786
+hash: sha256:0b8e2bfaf3450d9bae8095e5fefd67f5f1da4ba0ef301e714a3f9244b96bd1c3

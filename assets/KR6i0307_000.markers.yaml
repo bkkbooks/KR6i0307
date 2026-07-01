@@ -1,0 +1,674 @@
+canonical_identifier: bkk:krp/KR6i0307/bkk/v1/markers/0
+seq: 0
+markers:
+  front:
+  - {type: line-break, offset: 0, content: '', id: KR6i0307_T_000-0083b02, ed: T, 'n': 0083b02}
+  - {type: line-break, offset: 0, content: '', id: KR6i0307_T_000-0083b03, ed: T, 'n': 0083b03}
+  - {type: line-break, offset: 0, content: '', id: KR6i0307_T_000-0083b04, ed: T, 'n': 0083b04}
+  - {type: punctuation, offset: 0, content: 'N', id: KR6i0307_T_000-bkkpn1}
+  - {type: punctuation, offset: 0, content: o, id: KR6i0307_T_000-bkkpn2}
+  - {type: punctuation, offset: 0, content: ., id: KR6i0307_T_000-bkkpn3}
+  - {type: punctuation, offset: 0, content: '1', id: KR6i0307_T_000-bkkpn4}
+  - {type: punctuation, offset: 0, content: '7', id: KR6i0307_T_000-bkkpn5}
+  - {type: punctuation, offset: 0, content: '8', id: KR6i0307_T_000-bkkpn6}
+  - {type: punctuation, offset: 0, content: '6', id: KR6i0307_T_000-bkkpn7}
+  - {type: punctuation, offset: 0, content: '[', id: KR6i0307_T_000-bkkpn8}
+  - {type: punctuation, offset: 0, content: c, id: KR6i0307_T_000-bkkpn9}
+  - {type: punctuation, offset: 0, content: f, id: KR6i0307_T_000-bkkpn10}
+  - {type: punctuation, offset: 0, content: ., id: KR6i0307_T_000-bkkpn11}
+  - {type: punctuation, offset: 0, content: 'N', id: KR6i0307_T_000-bkkpn12}
+  - {type: punctuation, offset: 0, content: o, id: KR6i0307_T_000-bkkpn13}
+  - {type: punctuation, offset: 0, content: s, id: KR6i0307_T_000-bkkpn14}
+  - {type: punctuation, offset: 0, content: ., id: KR6i0307_T_000-bkkpn15}
+  - {type: punctuation, offset: 0, content: '6', id: KR6i0307_T_000-bkkpn16}
+  - {type: punctuation, offset: 0, content: '6', id: KR6i0307_T_000-bkkpn17}
+  - {type: punctuation, offset: 0, content: '3', id: KR6i0307_T_000-bkkpn18}
+  - {type: punctuation, offset: 0, content: ',', id: KR6i0307_T_000-bkkpn19}
+  - {type: punctuation, offset: 0, content: '1', id: KR6i0307_T_000-bkkpn20}
+  - {type: punctuation, offset: 0, content: '7', id: KR6i0307_T_000-bkkpn21}
+  - {type: punctuation, offset: 0, content: '8', id: KR6i0307_T_000-bkkpn22}
+  - {type: punctuation, offset: 0, content: '5', id: KR6i0307_T_000-bkkpn23}
+  - {type: punctuation, offset: 0, content: ']', id: KR6i0307_T_000-bkkpn24}
+  - {type: line-break, offset: 0, content: '', id: KR6i0307_T_000-0083b05, ed: T, 'n': 0083b05}
+  - {type: variant, offset: 0, length: 9, content: 宋四明沙門釋知禮述, 甲: 北涼三藏法師曇無讖譯經天台智者大師說文句門人灌頂錄四明沙門知禮述文句記}
+  - {type: variant, offset: 8, length: 1, content: 大, 甲: 三大}
+  - {type: variant, offset: 12, length: 1, content: 釋, 甲: 經}
+  - {type: variant, offset: 12, length: 1, content: 二, 甲: 分二}
+  - {type: variant, offset: 14, length: 1, content: 釋, 甲: ''}
+  - {type: variant, offset: 14, length: 1, content: 解, 甲: 品}
+  - {type: variant, offset: 16, length: 1, content: 二, 甲: 句文分二}
+  - {type: variant, offset: 20, length: 1, content: 二, 甲: 句文分二}
+  - {type: variant, offset: 25, length: 1, content: 六, 甲: 示}
+  - {type: variant, offset: 50, length: 1, content: 名, 甲: 立}
+  - {type: variant, offset: 82, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 91, length: 1, content: 示, 甲: 未}
+  - {type: variant, offset: 107, length: 1, content: 極, 甲: 真}
+  - {type: variant, offset: 119, length: 1, content: 亦, 甲: 已}
+  - {type: variant, offset: 120, length: 1, content: 釋, 甲: 將釋此經文句大科分二初釋題二入文釋}
+  - {type: variant, offset: 139, length: 1, content: 科, 甲: 利}
+  - {type: variant, offset: 188, length: 1, content: 敘, 甲: 序}
+  - {type: variant, offset: 191, length: 1, content: 逸, 甲: 佚}
+  - {type: variant, offset: 208, length: 1, content: 敘, 甲: 序}
+  - {type: variant, offset: 216, length: 1, content: 者, 甲: ''}
+  - {type: variant, offset: 230, length: 2, content: 答乃, 甲: 乃答}
+  - {type: variant, offset: 244, length: 1, content: 健, 甲: 捷}
+  - {type: variant, offset: 247, length: 1, content: 健, 甲: 捷}
+  - {type: variant, offset: 286, length: 1, content: 知, 甲: 知二}
+  - {type: variant, offset: 332, length: 1, content: 不U220n1404_p0519b10P165n1634_p0298a02, 大: 下}
+  - {type: variant, offset: 335, length: 1, content: 釋, 甲: 經}
+  - {type: variant, offset: 355, length: 1, content: 成, 甲: 成文}
+  - {type: variant, offset: 372, length: 1, content: 關, 甲: 觀}
+  - {type: variant, offset: 373, length: 1, content: 國U220n1404_p0291b12P165n1634_p0030a04, 大: 園, 甲: 國}
+  - {type: variant, offset: 393, length: 1, content: 欲, 甲: 欲明}
+  - {type: variant, offset: 430, length: 1, content: 三, 甲: 二}
+  - {type: variant, offset: 440, length: 1, content: 解, 甲: 一}
+  - {type: variant, offset: 476, length: 1, content: 五, 甲: 二}
+  - {type: variant, offset: 494, length: 1, content: 釋, 甲: ''}
+  - {type: variant, offset: 499, length: 1, content: 二, 甲: 句文分二}
+  - {type: variant, offset: 500, length: 1, content: 蔔, 甲: 菊}
+  - {type: variant, offset: 560, length: 1, content: 切, 甲: 反}
+  - {type: variant, offset: 573, length: 1, content: 三, 甲: 文三}
+  - {type: variant, offset: 575, length: 1, content: 覺U220n1404_p0502a12P165n1634_p0278b06, 大: 學}
+  - {type: variant, offset: 580, length: 1, content: 初, 甲: 初讚相好三初}
+  - {type: variant, offset: 620, length: 1, content: 三, 甲: 二}
+  - {type: variant, offset: 627, length: 1, content: 乃, 甲: 及}
+  - {type: variant, offset: 630, length: 1, content: 耶, 甲: 邪}
+  - {type: variant, offset: 641, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 649, length: 1, content: 一, 甲: 十}
+  - {type: variant, offset: 656, length: 1, content: 遊, 甲: 游}
+  - {type: variant, offset: 672, length: 1, content: 四, 甲: 文四}
+  - {type: variant, offset: 704, length: 1, content: 也, 甲: ''}
+  - {type: variant, offset: 716, length: 1, content: 今, 甲: 令}
+  - {type: variant, offset: 730, length: 1, content: 況, 甲: 說}
+  - {type: variant, offset: 734, length: 1, content: 初, 甲: 初壽量品顯體}
+  - {type: variant, offset: 735, length: 1, content: 文, 甲: ''}
+  - {type: variant, offset: 745, length: 1, content: 禳, 甲: 攘}
+  - {type: variant, offset: 751, length: 1, content: 簡, 甲: 揀}
+  - {type: variant, offset: 780, length: 7, content: 段，分五：初，又分六, 甲: 五品明天王發誓勸獎人王弘宣此經文五初四王品以天力擁護請者分六}
+  - {type: variant, offset: 817, length: 1, content: 心, 甲: 心初絕言讚二絕心讚}
+  - {type: variant, offset: 837, length: 1, content: 遊, 甲: 游}
+  - {type: variant, offset: 841, length: 1, content: 遊, 甲: 游}
+  - {type: variant, offset: 849, length: 1, content: 遊, 甲: 游}
+  - {type: variant, offset: 871, length: 1, content: 遊, 甲: 游}
+  - {type: variant, offset: 872, length: 1, content: 人, 甲: 人三}
+  - {type: variant, offset: 872, length: 1, content: 歎, 甲: 歎經}
+  - {type: variant, offset: 904, length: 1, content: 啐, 大: 󱉘}
+  - {type: variant, offset: 908, length: 1, content: 辨, 甲: 辯}
+  - {type: variant, offset: 909, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 928, length: 1, content: 因, 甲: ''}
+  - {type: variant, offset: 932, length: 1, content: 智, 甲: 諦}
+  - {type: variant, offset: 934, length: 1, content: 與, 甲: 於}
+  - {type: variant, offset: 970, length: 1, content: 土, 甲: 二}
+  - {type: variant, offset: 982, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 1039, length: 1, content: 簡, 甲: 揀}
+  - {type: variant, offset: 1040, length: 1, content: 或, 甲: 匪}
+  - {type: variant, offset: 1082, length: 3, content: 釋〈空品, 甲: 四空品導成}
+  - {type: variant, offset: 1087, length: 1, content: 釋, 甲: 品}
+  - {type: variant, offset: 1089, length: 1, content: 二, 甲: 句文分二}
+  - {type: variant, offset: 1097, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 1101, length: 1, content: 旦U220n1404_p0397b07P165n1634_p0154a07, 大: 且, 甲: 旦}
+  - {type: variant, offset: 1105, length: 1, content: 於, 甲: 一}
+  - {type: variant, offset: 1107, length: 1, content: 耶, 甲: 邪}
+  - {type: variant, offset: 1131, length: 1, content: 釋, 甲: ''}
+  - {type: variant, offset: 1134, length: 1, content: 識, 甲: 生}
+  - {type: variant, offset: 1138, length: 1, content: 釋, 甲: ''}
+  - {type: variant, offset: 1144, length: 1, content: 解, 甲: 品}
+  - {type: variant, offset: 1146, length: 1, content: 二, 甲: 句文分二}
+  - {type: variant, offset: 1162, length: 1, content: 二, 甲: 二約}
+  - {type: variant, offset: 1182, length: 1, content: 往U220n1404_p0319b12P165n1634_p0062b02, 大: 住, 甲: 位}
+  - {type: variant, offset: 1222, length: 1, content: 遊, 甲: 游}
+  - {type: variant, offset: 1232, length: 1, content: 遊, 甲: 游}
+  - {type: variant, offset: 1234, length: 1, content: 初, 甲: 三初}
+  - {type: variant, offset: 1268, length: 1, content: 存, 甲: 存故}
+  - {type: variant, offset: 1296, length: 1, content: 遊, 甲: 游}
+  - {type: variant, offset: 1299, length: 1, content: 釋, 甲: 經}
+  - {type: variant, offset: 1317, length: 1, content: 諦, 甲: 諦二初約苦諦釋二例餘諦結}
+  - {type: variant, offset: 1321, length: 1, content: 諦, 甲: 諦二初約苦諦釋二例餘諦結}
+  - {type: variant, offset: 1334, length: 1, content: 攝, 甲: 示}
+  - {type: variant, offset: 1336, length: 1, content: 名, 甲: 明}
+  - {type: variant, offset: 1359, length: 8, content: 二、「有量」下，單示應身。, 甲: ''}
+  - {type: variant, offset: 1366, length: 1, content: 諭, 甲: 喻}
+  - {type: variant, offset: 1367, length: 3, content: 初義者, 甲: ''}
+  - {type: variant, offset: 1397, length: 1, content: 遊, 甲: 游}
+  - {type: variant, offset: 1398, length: 1, content: 法, 甲: 法文}
+  - {type: variant, offset: 1414, length: 1, content: 髦, 甲: 耄}
+  - {type: variant, offset: 1417, length: 1, content: 髦, 甲: 耄}
+  - {type: variant, offset: 1421, length: 1, content: 正U220n1404_p0273b02永樂南藏 約七（11698411）第6圖, 大: 至, 甲: 正}
+  - {type: variant, offset: 1425, length: 1, content: 遊, 甲: 游}
+  - {type: variant, offset: 1426, length: 1, content: 也, 甲: 二}
+  - {type: variant, offset: 1428, length: 1, content: 釋, 甲: ''}
+  - {type: variant, offset: 1428, length: 1, content: 俱, 甲: 拘}
+  - {type: variant, offset: 1433, length: 1, content: 釋, 甲: ''}
+  - {type: variant, offset: 1436, length: 1, content: 二, 甲: ''}
+  - {type: variant, offset: 1437, length: 1, content: 初, 甲: 句文分二初}
+  - {type: variant, offset: 1458, length: 1, content: 三, 甲: 三初集諦三}
+  - {type: variant, offset: 1468, length: 1, content: 苦, 甲: 二苦}
+  - {type: variant, offset: 1469, length: 1, content: 諦, 甲: 諦三初牒示二引證}
+  - {type: variant, offset: 1470, length: 1, content: 中, 甲: ''}
+  - {type: variant, offset: 1481, length: 1, content: 徧, 甲: 偏}
+  - {type: variant, offset: 1494, length: 1, content: 大, 甲: ''}
+  - {type: variant, offset: 1510, length: 1, content: 五, 甲: 文五}
+  - {type: variant, offset: 1533, length: 1, content: 煙, 甲: 烟}
+  - {type: variant, offset: 1541, length: 1, content: 故, 甲: 故三釋結}
+  - {type: variant, offset: 1551, length: 1, content: 磐, 甲: 盤}
+  - {type: variant, offset: 1555, length: 1, content: 道, 甲: 三道}
+  - {type: variant, offset: 1556, length: 1, content: 諦, 甲: 諦三初牒示二引證}
+  - {type: variant, offset: 1557, length: 1, content: 中, 甲: ''}
+  - {type: variant, offset: 1574, length: 1, content: 大, 甲: 人}
+  - {type: variant, offset: 1575, length: 1, content: 也, 甲: 也三釋}
+  - {type: variant, offset: 1588, length: 1, content: 二U220n1404_p0273b12P165n1634_p0005b06, 大: 三}
+  - {type: variant, offset: 1629, length: 1, content: 滅, 甲: 四滅}
+  - {type: variant, offset: 1630, length: 1, content: 諦, 甲: 諦三初牒示二引證}
+  - {type: variant, offset: 1631, length: 1, content: 中, 甲: ''}
+  - {type: variant, offset: 1647, length: 1, content: 歸, 甲: 歸三釋結}
+  - {type: variant, offset: 1679, length: 1, content: 苦X20n0358_p0184a02, 大: 若, 甲: 苦}
+  - {type: variant, offset: 1680, length: 1, content: 應, 甲: 形}
+  - {type: variant, offset: 1683, length: 3, content: 次義分, 甲: 二單示應身}
+  - {type: variant, offset: 1817, length: 1, content: 未U220n1404_p0372b01P165n1634_p0124a09, 大: 末, 甲: 未}
+  - {type: variant, offset: 1822, length: 1, content: 遊, 甲: 游}
+  - {type: variant, offset: 1830, length: 3, content: 扶文切, 甲: 撫文反}
+  - {type: variant, offset: 1845, length: 1, content: 知, 甲: 生}
+  - {type: variant, offset: 1850, length: 1, content: 項, 甲: 頂}
+  - {type: variant, offset: 1872, length: 1, content: 猶X20n0358_p0217a05, 大: 由, 甲: 猶}
+  - {type: variant, offset: 1903, length: 1, content: 法, 甲: 界}
+  - {type: variant, offset: 1940, length: 1, content: 遠, 甲: 達}
+  - {type: variant, offset: 1948, length: 1, content: 設, 甲: 謂}
+  - {type: variant, offset: 1976, length: 1, content: 遊, 甲: 游}
+  - {type: variant, offset: 2009, length: 1, content: 釋, 甲: ''}
+  - {type: variant, offset: 2009, length: 1, content: 遊, 甲: 游}
+  - {type: variant, offset: 2011, length: 1, content: 序, 甲: 緒}
+  - {type: variant, offset: 2016, length: 1, content: 含U220n1404_p0506a01, 大: 舍, 甲: 含}
+  - {type: variant, offset: 2032, length: 1, content: 永U220n1404_p0506a02P165n1634_p0283a02, 大: 水}
+  - {type: variant, offset: 2056, length: 1, content: 乃, 甲: 力}
+  - {type: variant, offset: 2057, length: 1, content: 三, 甲: 二}
+  - {type: variant, offset: 2113, length: 1, content: 無U220n1404_p0373a06P165n1634_p0125a06, 大: 經}
+  - {type: variant, offset: 2138, length: 1, content: 忻, 甲: 欣}
+  - {type: variant, offset: 2155, length: 1, content: 遊, 甲: 游}
+  - {type: variant, offset: 2155, length: 1, content: 忻, 甲: 欣}
+  - {type: variant, offset: 2195, length: 1, content: 耶, 甲: 邪}
+  - {type: variant, offset: 2205, length: 1, content: 而, 甲: 雖}
+  - {type: variant, offset: 2205, length: 2, content: 疑釋, 甲: 釋疑}
+  - {type: variant, offset: 2220, length: 1, content: 各U220n1404_p0454b01P165n1634_p0221b03, 大: 冬}
+  - {type: variant, offset: 2279, length: 1, content: 遊, 甲: 游}
+  - {type: variant, offset: 2297, length: 2, content: 求法, 甲: 法求}
+  - {type: variant, offset: 2300, length: 1, content: 倨, 甲: 踞}
+  - {type: variant, offset: 2302, length: 1, content: 若, 甲: 若也}
+  - {type: variant, offset: 2303, length: 1, content: 經, 甲: ''}
+  - {type: variant, offset: 2311, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 2320, length: 1, content: 論, 甲: 明}
+  - {type: variant, offset: 2333, length: 1, content: 經, 甲: ''}
+  - {type: variant, offset: 2340, length: 1, content: 遊, 甲: 游}
+  - {type: variant, offset: 2367, length: 1, content: 漚, 甲: 慪}
+  - {type: variant, offset: 2369, length: 1, content: 紀, 甲: 記}
+  - {type: variant, offset: 2376, length: 1, content: 漚, 甲: 慪}
+  - {type: variant, offset: 2391, length: 1, content: 遊, 甲: 游}
+  - {type: variant, offset: 2435, length: 1, content: 今X20n0358_p0230b21, 大: 令, 甲: 今}
+  - {type: variant, offset: 2453, length: 1, content: 䔧, 甲: 藜}
+  - {type: variant, offset: 2490, length: 1, content: 敘, 甲: 序}
+  - {type: variant, offset: 2555, length: 1, content: 遊, 甲: 游}
+  - {type: variant, offset: 2559, length: 1, content: 太, 甲: 大}
+  - {type: variant, offset: 2564, length: 1, content: 二, 甲: 三}
+  - {type: variant, offset: 2570, length: 1, content: 遊, 甲: 游}
+  - {type: variant, offset: 2576, length: 1, content: 結, 甲: 結文}
+  - {type: variant, offset: 2577, length: 1, content: 國, 甲: 國之}
+  - {type: variant, offset: 2586, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 2592, length: 1, content: 與X20n0358_p0185a17, 大: 興, 甲: 與}
+  - {type: variant, offset: 2597, length: 1, content: 解, 甲: 品}
+  - {type: variant, offset: 2599, length: 1, content: 二, 甲: 句文分二}
+  - {type: variant, offset: 2603, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 2613, length: 1, content: 也, 甲: ''}
+  - {type: variant, offset: 2639, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 2640, length: 1, content: 意, 甲: 義}
+  - {type: variant, offset: 2642, length: 1, content: 意, 甲: 意二述其以法護世}
+  - {type: variant, offset: 2653, length: 1, content: 淪, 甲: 論}
+  - {type: variant, offset: 2664, length: 1, content: 釋, 甲: ''}
+  - {type: variant, offset: 2667, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 2694, length: 1, content: 比, 甲: 此}
+  - {type: variant, offset: 2696, length: 1, content: 可, 甲: 可以}
+  - {type: variant, offset: 2709, length: 2, content: 名義, 甲: 義名}
+  - {type: variant, offset: 2730, length: 1, content: 禳, 甲: 攘}
+  - {type: variant, offset: 2769, length: 1, content: 會U220n1404_p0347b09P165n1634_p0095a05, 大: 曾, 甲: 會}
+  - {type: variant, offset: 2775, length: 1, content: 粱《物理論》（《平津館叢書》本）第16b頁X21n0375_p0535c09, 大: 梁}
+  - {type: variant, offset: 2780, length: 1, content: 王U220n1404_p0480b10P165n1634_p0253a06, 大: 工, 甲: 王}
+  - {type: variant, offset: 2813, length: 1, content: 三, 甲: 二}
+  - {type: variant, offset: 2830, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 2837, length: 1, content: 罰, 甲: 伐}
+  - {type: variant, offset: 2880, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 2931, length: 1, content: 三, 甲: 文三}
+  - {type: variant, offset: 2931, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 2937, length: 1, content: 毀, 甲: 之}
+  - {type: variant, offset: 2939, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 2944, length: 1, content: 穆, 甲: 睦}
+  - {type: variant, offset: 2959, length: 1, content: 界, 甲: 思}
+  - {type: variant, offset: 3016, length: 1, content: 究, 甲: 畢}
+  - {type: variant, offset: 3022, length: 1, content: 制, 甲: 製}
+  - {type: variant, offset: 3040, length: 2, content: 愛染, 甲: 染愛}
+  - {type: variant, offset: 3054, length: 1, content: 婇, 甲: 采}
+  - {type: variant, offset: 3055, length: 1, content: 名, 甲: 名文}
+  - {type: variant, offset: 3056, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 3057, length: 1, content: 采, 大: 釆}
+  - {type: variant, offset: 3084, length: 1, content: 漚, 甲: 慪}
+  - {type: variant, offset: 3094, length: 1, content: 列, 甲: 列初欲安己身二欲安妻子三欲安宮殿四欲王領殊勝五欲攝諸福德六欲國無憂苦}
+  - {type: variant, offset: 3097, length: 1, content: 未, 甲: 末}
+  - {type: variant, offset: 3099, length: 1, content: 六, 甲: 六初示莫放逸二示嚴法堂三示今洗沐四示專聽經五示和顏語六示應自慶}
+  - {type: variant, offset: 3103, length: 1, content: 疏, 甲: 數}
+  - {type: variant, offset: 3117, length: 1, content: 昧, 甲: 味}
+  - {type: variant, offset: 3121, length: 1, content: 法, 甲: 土}
+  - {type: variant, offset: 3153, length: 1, content: 漚, 甲: 慪}
+  - {type: variant, offset: 3165, length: 1, content: 者, 甲: 而}
+  - {type: variant, offset: 3172, length: 1, content: 釋, 甲: 經}
+  - {type: variant, offset: 3183, length: 1, content: 釋, 甲: ''}
+  - {type: variant, offset: 3187, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 3191, length: 1, content: 則, 甲: 即}
+  - {type: variant, offset: 3197, length: 1, content: 漚, 甲: 慪}
+  - {type: variant, offset: 3209, length: 1, content: 遊, 甲: 游}
+  - {type: variant, offset: 3211, length: 1, content: 空, 甲: 法}
+  - {type: variant, offset: 3212, length: 1, content: 述, 甲: 二述}
+  - {type: variant, offset: 3213, length: 1, content: 釋, 甲: 經}
+  - {type: variant, offset: 3249, length: 1, content: 辨, 甲: 辯}
+  - {type: variant, offset: 3270, length: 1, content: 列, 甲: 列初懺由心口造惡業}
+  - {type: variant, offset: 3271, length: 1, content: 裹U220n1404_p0482a03, 大: 裏, 甲: 裹}
+  - {type: variant, offset: 3295, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 3302, length: 1, content: 照, 甲: 照二懺內外因緣造惡業三懺五欲因緣造惡業}
+  - {type: variant, offset: 3303, length: 1, content: 經, 甲: ''}
+  - {type: variant, offset: 3309, length: 1, content: 助, 甲: 照}
+  - {type: variant, offset: 3317, length: 1, content: 辨, 甲: 辯}
+  - {type: variant, offset: 3325, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 3327, length: 1, content: 也, 甲: 也四懺信受邪師造惡業}
+  - {type: variant, offset: 3328, length: 2, content: 經云, 甲: ''}
+  - {type: variant, offset: 3335, length: 1, content: 辨, 甲: 辯}
+  - {type: variant, offset: 3338, length: 1, content: 實, 甲: 貴}
+  - {type: variant, offset: 3351, length: 1, content: 科, 甲: 科初佛敘尊相欲說二佛敘尊相誠聽三明說論處所}
+  - {type: variant, offset: 3356, length: 1, content: 疾, 甲: 嫉}
+  - {type: variant, offset: 3360, length: 1, content: 等, 甲: 等二初正引}
+  - {type: variant, offset: 3366, length: 1, content: 染, 甲: 著}
+  - {type: variant, offset: 3368, length: 1, content: 文, 甲: 文初問呼人為天二問何名天子三問處王宮殿何故名天四問人王治世那得名天}
+  - {type: variant, offset: 3375, length: 1, content: 媚, 甲: 媚五隨順惡主造惡業六愛心所使造惡業七為衣食女色造惡業八於佛世敬田造惡業九於無佛世敬田造惡業}
+  - {type: variant, offset: 3400, length: 1, content: 疏, 甲: 疏初述成上願安身二述成上安樂三述成上願安妻子四述成上欲攝福聚五述成上願安宮殿六述成上王領第一}
+  - {type: variant, offset: 3407, length: 1, content: 物, 甲: 物十於正法造惡十一於恩田造惡業}
+  - {type: variant, offset: 3438, length: 1, content: 故, 甲: 故十二總一切處造惡業}
+  - {type: variant, offset: 3439, length: 1, content: 經, 甲: ''}
+  - {type: variant, offset: 3446, length: 1, content: 經, 甲: ''}
+  - {type: variant, offset: 3451, length: 1, content: 憍, 甲: 驕}
+  - {type: variant, offset: 3468, length: 1, content: 論, 甲: 謂}
+  - {type: variant, offset: 3489, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 3493, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 3498, length: 1, content: 五, 甲: 五里}
+  - {type: variant, offset: 3506, length: 1, content: 諭, 甲: 喻}
+  - {type: variant, offset: 3511, length: 1, content: 諭, 甲: 喻}
+  - {type: variant, offset: 3519, length: 1, content: 諭, 甲: 喻}
+  - {type: variant, offset: 3539, length: 1, content: 經, 甲: ''}
+  - {type: variant, offset: 3560, length: 1, content: 三, 甲: 二}
+  - {type: variant, offset: 3587, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 3596, length: 1, content: 世, 甲: 生}
+  - {type: variant, offset: 3626, length: 1, content: 著U220n1404_p0527b11P165n1634_p0307b05, 大: 者, 甲: 著}
+  - {type: variant, offset: 3638, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 3649, length: 1, content: 諭, 甲: 喻}
+  - {type: variant, offset: 3691, length: 1, content: 釋, 甲: ''}
+  - {type: variant, offset: 3694, length: 1, content: 品, 甲: 品滅惡}
+  - {type: variant, offset: 3697, length: 1, content: 釋, 甲: 品}
+  - {type: variant, offset: 3699, length: 1, content: 二, 甲: 句文分二二}
+  - {type: variant, offset: 3724, length: 1, content: 飛ZS01n0001_p0336a20, 大: ''}
+  - {type: variant, offset: 3739, length: 1, content: 竟, 甲: 得}
+  - {type: variant, offset: 3755, length: 1, content: 次, 甲: 二}
+  - {type: variant, offset: 3768, length: 1, content: 聞, 甲: 開}
+  - {type: variant, offset: 3775, length: 1, content: 文, 甲: 文釋義二初分文}
+  - {type: variant, offset: 3822, length: 6, content: 五：初、約伏首釋, 甲: ''}
+  - {type: variant, offset: 3826, length: 1, content: 二, 甲: 二約教觀釋二}
+  - {type: variant, offset: 3834, length: 1, content: 鉿, 甲: 鈴}
+  - {type: variant, offset: 3842, length: 1, content: 華U220n1404_p0377b03P165n1634_p0130a08, 大: 蓽, 甲: 華}
+  - {type: variant, offset: 3858, length: 1, content: 解, 甲: 品}
+  - {type: variant, offset: 3860, length: 1, content: 二, 甲: 句文分二}
+  - {type: variant, offset: 3868, length: 1, content: 名, 甲: 名文}
+  - {type: variant, offset: 3877, length: 1, content: 七, 甲: 十}
+  - {type: variant, offset: 3886, length: 1, content: 共U220n1404_p0319b12P165n1634_p0070b01, 大: 其, 甲: 共}
+  - {type: variant, offset: 3921, length: 1, content: 也, 甲: 也分五}
+  - {type: variant, offset: 3925, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 3990, length: 1, content: 論U220n1404_p0279b09永樂南藏 約七（11698411）第15圖, 大: 謂, 甲: 論}
+  - {type: variant, offset: 4096, length: 1, content: 衰, 甲: 衰勸}
+  - {type: variant, offset: 4098, length: 2, content: 今我, 甲: 我今}
+  - {type: variant, offset: 4111, length: 1, content: 耳, 甲: 耳二結}
+  - {type: variant, offset: 4153, length: 1, content: 三, 甲: 二}
+  - {type: variant, offset: 4184, length: 1, content: 釋, 甲: 經}
+  - {type: variant, offset: 4227, length: 1, content: 薄, 甲: 博}
+  - {type: variant, offset: 4228, length: 1, content: 止, 甲: 正}
+  - {type: variant, offset: 4278, length: 1, content: 師, 甲: 諦}
+  - {type: variant, offset: 4299, length: 1, content: 蝀, 大: 𧍴}
+  - {type: variant, offset: 4304, length: 1, content: 植, 甲: 殖}
+  - {type: variant, offset: 4322, length: 1, content: 諭, 甲: 喻}
+  - {type: variant, offset: 4332, length: 1, content: 佛, 甲: 佛二}
+  - {type: variant, offset: 4332, length: 1, content: 絳, 甲: 雩}
+  - {type: variant, offset: 4366, length: 1, content: 也, 甲: 也四明負水濟魚}
+  - {type: variant, offset: 4374, length: 1, content: 忻, 甲: 欣}
+  - {type: variant, offset: 4379, length: 1, content: 徬, 甲: 彷}
+  - {type: variant, offset: 4384, length: 1, content: 切, 甲: 反}
+  - {type: variant, offset: 4388, length: 1, content: 切, 甲: 反}
+  - {type: variant, offset: 4390, length: 1, content: 生, 甲: 主}
+  - {type: variant, offset: 4408, length: 1, content: 根, 甲: 根文}
+  - {type: variant, offset: 4419, length: 1, content: 逐, 甲: 遂}
+  - {type: variant, offset: 4447, length: 1, content: 既, 甲: 此}
+  - {type: variant, offset: 4459, length: 2, content: 俗真, 甲: 真俗}
+  - {type: variant, offset: 4472, length: 1, content: 明, 甲: 明生法二}
+  - {type: variant, offset: 4472, length: 1, content: 遊, 甲: 游}
+  - {type: variant, offset: 4487, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 4510, length: 1, content: 逐, 甲: 遂}
+  - {type: variant, offset: 4597, length: 1, content: 三, 甲: 二}
+  - {type: variant, offset: 4605, length: 1, content: 辨, 甲: 辯}
+  - {type: variant, offset: 4621, length: 1, content: 由, 甲: 由文}
+  - {type: variant, offset: 4658, length: 1, content: 即U220n1404_p0512a10P165n1634_p0290b04, 大: 既}
+  - {type: variant, offset: 4690, length: 1, content: 諭, 甲: 喻}
+  - {type: variant, offset: 4712, length: 1, content: 今U220n1404_p0379b06P165n1634_p0132b09, 大: 令, 甲: 今}
+  - {type: variant, offset: 4717, length: 1, content: 無, 甲: 扶}
+  - {type: variant, offset: 4719, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 4737, length: 1, content: 末X20n0358_p0234a18, 大: 未}
+  - {type: variant, offset: 4744, length: 1, content: 增, 甲: 唱}
+  - {type: variant, offset: 4750, length: 1, content: 一, 甲: 二}
+  - {type: variant, offset: 4754, length: 1, content: 釋, 甲: 二}
+  - {type: variant, offset: 4760, length: 1, content: 解, 甲: 品}
+  - {type: variant, offset: 4762, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 4790, length: 0, content: U220n1404_p0406b08P165n1634_p0165a04, 大: 二}
+  - {type: variant, offset: 4797, length: 1, content: 經, 甲: ''}
+  - {type: variant, offset: 4807, length: 1, content: 辯, 甲: 辨}
+  - {type: variant, offset: 4813, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 4872, length: 1, content: 三, 甲: 二}
+  - {type: variant, offset: 4889, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 4935, length: 1, content: 三, 甲: 文三}
+  - {type: variant, offset: 4948, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 4950, length: 1, content: 機, 甲: 机}
+  - {type: variant, offset: 4957, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 4997, length: 1, content: 銷U220n1404_p0380a11P165n1634_p0133b06, 大: 鎖, 甲: 消}
+  - {type: variant, offset: 5023, length: 1, content: 辨U220n1404_p0353a09P165n1634_p0101b07, 大: 辦, 甲: 辨}
+  - {type: variant, offset: 5035, length: 1, content: 諭, 甲: 喻}
+  - {type: variant, offset: 5035, length: 1, content: 釋, 甲: 經}
+  - {type: variant, offset: 5044, length: 1, content: 諭, 甲: 喻}
+  - {type: variant, offset: 5055, length: 1, content: 諭, 甲: 喻}
+  - {type: variant, offset: 5065, length: 1, content: 諭, 甲: 喻}
+  - {type: variant, offset: 5110, length: 1, content: 釋, 甲: 釋初明事本}
+  - {type: variant, offset: 5116, length: 1, content: 一, 甲: 三}
+  - {type: variant, offset: 5125, length: 1, content: 際, 甲: 際二明聖王請法三明尊者宣揚}
+  - {type: variant, offset: 5163, length: 1, content: 也, 甲: 也四明輪王行施}
+  - {type: variant, offset: 5165, length: 1, content: 諭, 甲: 喻}
+  - {type: variant, offset: 5195, length: 1, content: 切, 甲: 反}
+  - {type: variant, offset: 5202, length: 1, content: 也, 甲: 也五結會古今六引因果證勸}
+  - {type: variant, offset: 5212, length: 1, content: 諭, 甲: 喻}
+  - {type: variant, offset: 5247, length: 1, content: 辨, 甲: 辯}
+  - {type: variant, offset: 5270, length: 1, content: 遊, 甲: 游}
+  - {type: variant, offset: 5293, length: 1, content: 遊, 甲: 游}
+  - {type: variant, offset: 5296, length: 5, content: 二、「初四」下，釋, 甲: ''}
+  - {type: variant, offset: 5303, length: 1, content: 三, 甲: 三初明六根文四}
+  - {type: variant, offset: 5304, length: 5, content: 初、釋六入，四, 甲: ''}
+  - {type: variant, offset: 5312, length: 1, content: 六, 甲: 文六}
+  - {type: variant, offset: 5368, length: 1, content: 魚, 甲: 魚改}
+  - {type: variant, offset: 5390, length: 1, content: 合, 甲: 合二}
+  - {type: variant, offset: 5409, length: 1, content: 住, 甲: 主}
+  - {type: variant, offset: 5414, length: 1, content: 者, 甲: ''}
+  - {type: variant, offset: 5455, length: 1, content: 謂, 甲: 諸}
+  - {type: variant, offset: 5517, length: 1, content: 辦, 甲: 辨}
+  - {type: variant, offset: 5544, length: 1, content: 釋, 甲: 明}
+  - {type: variant, offset: 5548, length: 1, content: 四, 甲: 文四}
+  - {type: variant, offset: 5552, length: 1, content: 辨, 甲: 辯}
+  - {type: variant, offset: 5566, length: 1, content: 釋, 甲: 品}
+  - {type: variant, offset: 5568, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 5575, length: 1, content: 徧, 甲: 偏}
+  - {type: variant, offset: 5590, length: 1, content: 應, 甲: 察}
+  - {type: variant, offset: 5608, length: 1, content: 珠, 甲: 味}
+  - {type: variant, offset: 5619, length: 1, content: 匪, 甲: 迹}
+  - {type: variant, offset: 5686, length: 1, content: 釋, 甲: 經}
+  - {type: variant, offset: 5687, length: 2, content: 謂隣X20n0358_p0204c09, 大: 謂, 甲: 謂隣}
+  - {type: variant, offset: 5697, length: 1, content: 釋, 甲: 明}
+  - {type: variant, offset: 5699, length: 1, content: 清, 甲: 請}
+  - {type: variant, offset: 5728, length: 1, content: 逐, 甲: 遂}
+  - {type: variant, offset: 5779, length: 1, content: 釋, 乙: 品}
+  - {type: variant, offset: 5781, length: 1, content: 二, 甲: 句文分二}
+  - {type: variant, offset: 5792, length: 1, content: 耶, 甲: 邪}
+  - {type: variant, offset: 5797, length: 1, content: 已, 甲: 亦}
+  - {type: variant, offset: 5832, length: 1, content: 二, 甲: 三}
+  - {type: variant, offset: 5839, length: 1, content: 善, 甲: 害}
+  - {type: variant, offset: 5877, length: 1, content: 令, 甲: 今}
+  - {type: variant, offset: 5878, length: 1, content: 縛, 甲: 轉}
+  - {type: variant, offset: 5886, length: 1, content: 明, 甲: ''}
+  - {type: variant, offset: 5888, length: 1, content: 主, 甲: 主二}
+  - {type: variant, offset: 5915, length: 1, content: 忻, 甲: 欣}
+  - {type: variant, offset: 5916, length: 2, content: 法，法X20n0358_p0273a08, 大: 法，, 甲: 法法}
+  - {type: variant, offset: 5917, length: 1, content: 三, 甲: 二}
+  - {type: variant, offset: 5932, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 5936, length: 1, content: 草, 甲: 豈}
+  - {type: variant, offset: 5980, length: 1, content: 冥, 甲: 泯}
+  - {type: variant, offset: 5980, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 5997, length: 1, content: 盧U220n1404_p0382b10P165n1634_p0136b05, 大: 慮}
+  - {type: variant, offset: 6001, length: 2, content: 法財, 甲: 財法}
+  - {type: variant, offset: 6016, length: 1, content: 體U220n1404_p0382b10P165n1634_p0136b05, 大: 髓}
+  - {type: variant, offset: 6062, length: 1, content: 四X20n0358_p0190a02, 大: 作, 甲: 四}
+  - {type: variant, offset: 6065, length: 1, content: 註, 甲: 注}
+  - {type: variant, offset: 6079, length: 1, content: 簡, 甲: 揀}
+  - {type: variant, offset: 6135, length: 1, content: 二U220n1404_p0489a03, 大: 三, 甲: 二}
+  - {type: variant, offset: 6135, length: 1, content: 釋, 甲: 經}
+  - {type: variant, offset: 6144, length: 6, content: 二、「亦無」下，釋後, 甲: ''}
+  - {type: variant, offset: 6145, length: 1, content: 耆U220n1404_p0383a07P165n1634_p0137a04, 大: 者}
+  - {type: variant, offset: 6156, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 6163, length: 1, content: 為, 甲: 謂}
+  - {type: variant, offset: 6173, length: 1, content: 二, 甲: 三}
+  - {type: variant, offset: 6212, length: 1, content: 宗, 甲: 宗文}
+  - {type: variant, offset: 6224, length: 1, content: 根, 甲: 相}
+  - {type: variant, offset: 6244, length: 1, content: 義, 甲: 義二初敘緣起十}
+  - {type: variant, offset: 6250, length: 1, content: 列, 甲: 列初地塔涌二大眾生疑三佛起禮四樹神問禮五佛塔禮六命阿難取七阿難述骨狀八命示大眾九奉命取示十佛勸眾禮}
+  - {type: variant, offset: 6274, length: 1, content: 義, 甲: 意}
+  - {type: variant, offset: 6288, length: 1, content: 列, 甲: 列初明本眷屬二明遊行三各述相四見產虎五各陳觀見}
+  - {type: variant, offset: 6310, length: 1, content: 三, 甲: 二}
+  - {type: variant, offset: 6315, length: 1, content: 與, 甲: 以}
+  - {type: variant, offset: 6322, length: 1, content: 釋, 甲: 釋六}
+  - {type: variant, offset: 6330, length: 1, content: 列, 甲: 列初頌上長行秖能聽經即是舉圓妙以勸修}
+  - {type: variant, offset: 6377, length: 1, content: 處, 甲: 處二}
+  - {type: variant, offset: 6384, length: 3, content: 士限切, 甲: 上限反}
+  - {type: variant, offset: 6416, length: 1, content: 文, 甲: 文初中觀境二假觀境三空觀境四結成}
+  - {type: variant, offset: 6416, length: 1, content: 佛, 甲: 佛二舉聽經即能攘災以勸修}
+  - {type: variant, offset: 6435, length: 1, content: 也, 甲: 也三舉聽經致靈瑞以勸修}
+  - {type: variant, offset: 6448, length: 1, content: 氏, 甲: 氏四舉祇聽經有威力以勸修}
+  - {type: variant, offset: 6451, length: 1, content: 捍, 甲: 悍}
+  - {type: variant, offset: 6459, length: 1, content: 舉, 甲: 舉聽經}
+  - {type: variant, offset: 6464, length: 1, content: 以, 甲: 鬼神以}
+  - {type: variant, offset: 6467, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 6477, length: 1, content: 也, 甲: 也經}
+  - {type: variant, offset: 6517, length: 1, content: 實, 甲: 資}
+  - {type: variant, offset: 6520, length: 1, content: 當T04n0197_p0171a21, 大: 常, 甲: 當}
+  - {type: variant, offset: 6547, length: 1, content: 釋, 甲: 釋二初捨身二感動天地}
+  - {type: variant, offset: 6590, length: 1, content: 失, 甲: 先}
+  - {type: variant, offset: 6591, length: 1, content: 釋, 甲: 釋二初兩兄愁惱二父母愁苦}
+  - {type: variant, offset: 6595, length: 1, content: 棹, 甲: 櫂}
+  - {type: variant, offset: 6620, length: 2, content: 脫因, 甲: ''}
+  - {type: variant, offset: 6639, length: 1, content: 殺, 甲: 弒}
+  - {type: variant, offset: 6646, length: 1, content: 頌, 甲: 願}
+  - {type: variant, offset: 6689, length: 1, content: 惱, 甲: 惱六舉秖聽經能令國土安樂以勸修}
+  - {type: variant, offset: 6737, length: 1, content: 失, 甲: 夫}
+  - {type: variant, offset: 6750, length: 1, content: 正, 甲: 證}
+  - {type: variant, offset: 6799, length: 1, content: 三, 甲: 二}
+  - {type: variant, offset: 6808, length: 2, content: 天王, 甲: 王天}
+  - {type: variant, offset: 6845, length: 1, content: 二, 甲: 三}
+  - {type: variant, offset: 6859, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 6859, length: 1, content: 人, 甲: 八}
+  - {type: variant, offset: 6866, length: 1, content: 切, 甲: 反}
+  - {type: variant, offset: 6871, length: 1, content: 諭, 甲: 喻}
+  - {type: variant, offset: 6877, length: 2, content: 持護, 甲: 護持}
+  - {type: variant, offset: 6897, length: 1, content: 經, 甲: 經主}
+  - {type: variant, offset: 6899, length: 1, content: 璞U220n1404_p0385a03P165n1634_p0139a08, 大: 𤩶}
+  - {type: variant, offset: 6914, length: 1, content: 三, 甲: 文三}
+  - {type: variant, offset: 6929, length: 1, content: 婇, 甲: 采}
+  - {type: variant, offset: 6935, length: 1, content: 諭, 甲: 喻}
+  - {type: variant, offset: 6951, length: 1, content: 勤, 甲: 動}
+  - {type: variant, offset: 6982, length: 1, content: 諭, 甲: 喻}
+  - {type: variant, offset: 6986, length: 1, content: 簡, 甲: 簡二初簡}
+  - {type: variant, offset: 6993, length: 1, content: 汗P165n1546_p0139b03, 大: 污}
+  - {type: variant, offset: 6995, length: 1, content: 揀, 甲: 簡}
+  - {type: variant, offset: 6998, length: 1, content: 諭, 甲: 喻}
+  - {type: variant, offset: 7000, length: 1, content: 諭, 甲: 喻}
+  - {type: variant, offset: 7024, length: 1, content: 諭, 甲: 喻}
+  - {type: variant, offset: 7071, length: 1, content: 慈U220n1404_p0385b01P165n1634_p0139b08, 大: 茲}
+  - {type: variant, offset: 7075, length: 2, content: 喻燼, 甲: 燼喻}
+  - {type: variant, offset: 7086, length: 1, content: 歎U220n1404_p0412a11P165n1634_p0171b09, 大: 歡}
+  - {type: variant, offset: 7093, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 7106, length: 1, content: 實, 甲: 寶}
+  - {type: variant, offset: 7134, length: 1, content: 謂, 甲: 胡買反}
+  - {type: variant, offset: 7135, length: 1, content: 治U220n1404_p0385b05P165n1634_p0140a02, 大: 冶, 甲: 治}
+  - {type: variant, offset: 7144, length: 1, content: 諭, 甲: 喻}
+  - {type: variant, offset: 7144, length: 1, content: 釋, 甲: 品}
+  - {type: variant, offset: 7146, length: 1, content: 二, 甲: 句文分二}
+  - {type: variant, offset: 7156, length: 1, content: 諭, 甲: 喻}
+  - {type: variant, offset: 7163, length: 1, content: 諭, 甲: 喻}
+  - {type: variant, offset: 7164, length: 1, content: 耳, 甲: 爾}
+  - {type: variant, offset: 7165, length: 1, content: 諭, 甲: 喻}
+  - {type: variant, offset: 7170, length: 1, content: 意U220n1404_p0385b07P165n1634_p0140a04, 大: 是, 甲: 意}
+  - {type: variant, offset: 7179, length: 1, content: 諭, 甲: 喻}
+  - {type: variant, offset: 7186, length: 1, content: 法, 甲: 法文}
+  - {type: variant, offset: 7192, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 7208, length: 1, content: 二, 甲: 二初別現柑文二}
+  - {type: variant, offset: 7218, length: 1, content: 切, 甲: 反}
+  - {type: variant, offset: 7223, length: 1, content: 諭, 甲: 喻}
+  - {type: variant, offset: 7228, length: 1, content: 切, 甲: 反}
+  - {type: variant, offset: 7230, length: 1, content: 諭, 甲: 喻}
+  - {type: variant, offset: 7242, length: 1, content: 切, 甲: 反}
+  - {type: variant, offset: 7249, length: 1, content: 切, 甲: 反}
+  - {type: variant, offset: 7256, length: 1, content: 切, 甲: 反}
+  - {type: variant, offset: 7262, length: 1, content: 切, 甲: 反}
+  - {type: variant, offset: 7272, length: 1, content: 切, 甲: 反}
+  - {type: variant, offset: 7280, length: 1, content: 解, 甲: 品}
+  - {type: variant, offset: 7282, length: 1, content: 二, 甲: 句文分二}
+  - {type: variant, offset: 7304, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 7317, length: 2, content: 玻𭹳, 甲: 頗梨}
+  - {type: variant, offset: 7327, length: 0, content: 󰊛, 甲: 骨}
+  - {type: variant, offset: 7368, length: 1, content: 文U220n1404_p0413a03, 大: 丈, 甲: 文}
+  - {type: variant, offset: 7381, length: 1, content: 三, 甲: ''}
+  - {type: variant, offset: 7382, length: 1, content: 釋, 甲: 經}
+  - {type: variant, offset: 7402, length: 2, content: 根謂X20n0358_p0225b21, 大: 根, 甲: 根謂}
+  - {type: variant, offset: 7494, length: 1, content: 言, 甲: 言歎}
+  - {type: variant, offset: 7536, length: 1, content: 技, 甲: 伎}
+  - {type: variant, offset: 7552, length: 1, content: 釋, 甲: 品}
+  - {type: variant, offset: 7553, length: 2, content: 事惡, 甲: 惡事}
+  - {type: variant, offset: 7554, length: 1, content: 二, 甲: 句文分二}
+  - {type: variant, offset: 7560, length: 1, content: 忻, 甲: 欣}
+  - {type: variant, offset: 7571, length: 1, content: 為U220n1404_p0467b03P165n1634_p0237a08, 大: 惑, 甲: 為}
+  - {type: variant, offset: 7581, length: 1, content: 切, 甲: 反}
+  - {type: variant, offset: 7710, length: 1, content: 故, 甲: 文}
+  - {type: variant, offset: 7727, length: 4, content: 二、隨文釋, 甲: ''}
+  - {type: variant, offset: 7811, length: 1, content: 釋, 甲: 破}
+  - {type: variant, offset: 7836, length: 1, content: 明, 甲: ''}
+  - {type: variant, offset: 7839, length: 1, content: 報, 甲: 報文}
+  - {type: variant, offset: 7860, length: 1, content: 旋, 甲: 陀}
+  - {type: variant, offset: 7892, length: 0, content: X20n0358_p0226b07, 大: 至, 甲: ''}
+  - {type: variant, offset: 7894, length: 1, content: 切, 甲: 反}
+  - {type: variant, offset: 7936, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 7950, length: 1, content: 報, 甲: 報文}
+  - {type: variant, offset: 7987, length: 1, content: 三, 甲: 文三}
+  - {type: variant, offset: 8030, length: 1, content: 刺, 甲: 賴}
+  - {type: variant, offset: 8040, length: 1, content: 勸P165n1634_p0142b05, 大: 勤, 甲: 勸}
+  - {type: variant, offset: 8041, length: 1, content: 報, 甲: 報文}
+  - {type: variant, offset: 8105, length: 1, content: 苦, 甲: 苦二願作珠王}
+  - {type: variant, offset: 8106, length: 1, content: 次, 甲: ''}
+  - {type: variant, offset: 8110, length: 1, content: 非, 甲: 上}
+  - {type: variant, offset: 8129, length: 1, content: 伸, 甲: 申}
+  - {type: variant, offset: 8160, length: 3, content: 次」下，釋, 甲: 破}
+  - {type: variant, offset: 8165, length: 1, content: 障, 甲: 障文}
+  - {type: variant, offset: 8169, length: 1, content: 報, 甲: 報文}
+  - {type: variant, offset: 8171, length: 1, content: 切, 甲: 反}
+  - {type: variant, offset: 8200, length: 1, content: 立, 甲: 意}
+  - {type: variant, offset: 8220, length: 1, content: 報, 甲: 報文}
+  - {type: variant, offset: 8245, length: 1, content: 伸, 甲: 申}
+  - {type: variant, offset: 8252, length: 1, content: 切, 甲: 反}
+  - {type: variant, offset: 8295, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 8322, length: 1, content: 相, 甲: 相文}
+  - {type: variant, offset: 8328, length: 1, content: 故, 甲: 改}
+  - {type: variant, offset: 8333, length: 1, content: 伸, 甲: 申}
+  - {type: variant, offset: 8333, length: 1, content: 品, 甲: 品生善}
+  - {type: variant, offset: 8336, length: 1, content: 釋, 甲: 品}
+  - {type: variant, offset: 8338, length: 1, content: 二, 甲: 句文分二}
+  - {type: variant, offset: 8347, length: 1, content: 凡U220n1404_p0469b01P165n1634_p0239b03, 大: 兄, 甲: 凡}
+  - {type: variant, offset: 8357, length: 1, content: 數, 甲: 如}
+  - {type: variant, offset: 8384, length: 1, content: 傳, 甲: 轉}
+  - {type: variant, offset: 8406, length: 2, content: 相信, 甲: 信相}
+  - {type: variant, offset: 8433, length: 1, content: 得, 甲: 傳}
+  - {type: variant, offset: 8454, length: 1, content: 解, 甲: 品}
+  - {type: variant, offset: 8456, length: 1, content: 二, 甲: 句文分二}
+  - {type: variant, offset: 8458, length: 1, content: 呰, 甲: 訾}
+  - {type: variant, offset: 8472, length: 1, content: 藉, 甲: 籍}
+  - {type: variant, offset: 8491, length: 1, content: 障, 甲: 障文}
+  - {type: variant, offset: 8496, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 8507, length: 1, content: 地, 甲: 地神}
+  - {type: variant, offset: 8561, length: 2, content: 破主, 甲: 主破}
+  - {type: variant, offset: 8569, length: 1, content: 褓, 甲: 裒}
+  - {type: variant, offset: 8592, length: 1, content: 婺, 大: 須}
+  - {type: variant, offset: 8610, length: 1, content: 觜U220n1404_p0338a08P165n1634_p0084b02, 大: 嘴}
+  - {type: variant, offset: 8636, length: 1, content: 初, 甲: 初對}
+  - {type: variant, offset: 8640, length: 1, content: 蕤X20n0358_p0153a12, 大: 󱉚}
+  - {type: variant, offset: 8652, length: 1, content: 唯, 甲: 惟}
+  - {type: variant, offset: 8659, length: 1, content: 釋, 甲: 經}
+  - {type: variant, offset: 8662, length: 1, content: 氐，T13n0397_p0138c21T36n1739_p0860a10, 大: 氏}
+  - {type: variant, offset: 8672, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 8677, length: 1, content: 釋, 甲: 經}
+  - {type: variant, offset: 8699, length: 1, content: 觜T21n1308_p0448c07, 大: 嘴}
+  - {type: variant, offset: 8700, length: 0, content: T21n1308_p0448c07, 大: 觽, 甲: 檇醉綏反}
+  - {type: variant, offset: 8705, length: 1, content: 輿T21n1308_p0448c07, 大: 與}
+  - {type: variant, offset: 8717, length: 1, content: 之, 甲: 之初法味增長}
+  - {type: variant, offset: 8719, length: 1, content: 熒U220n1404_p0338b03P165n1634_p0084b09, 大: 榮}
+  - {type: variant, offset: 8725, length: 1, content: 于U220n1404_p0416a11P165n1634_p0176b05, 大: 干, 甲: 于}
+  - {type: variant, offset: 8747, length: 1, content: 護, 甲: 護二氣力增長三地味增長四諸物增長五五果增長}
+  - {type: variant, offset: 8768, length: 1, content: 致, 甲: 致六修行增長七供養增長八流通增長}
+  - {type: variant, offset: 8773, length: 1, content: 曰U220n1404_p0338b06P165n1634_p0085a02, 大: 白, 甲: 曰}
+  - {type: variant, offset: 8776, length: 1, content: 火U220n1404_p0338b06P165n1634_p0085a02, 大: 水}
+  - {type: variant, offset: 8793, length: 1, content: 起, 甲: 起初眷屬增長二地味增長}
+  - {type: variant, offset: 8805, length: 1, content: 廣, 甲: 廣三諸物增長四快樂增長五依報增長}
+  - {type: variant, offset: 8815, length: 1, content: 切, 甲: 反}
+  - {type: variant, offset: 8817, length: 1, content: 三, 甲: 文三}
+  - {type: variant, offset: 8819, length: 1, content: 懷, 甲: 壞}
+  - {type: variant, offset: 8821, length: 1, content: 切, 甲: 反}
+  - {type: variant, offset: 8825, length: 1, content: 經, 甲: 經六}
+  - {type: variant, offset: 8829, length: 1, content: 起, 甲: 起初專聽增長二功德增長三教他增長四地味增長五受樂增長六信施增長}
+  - {type: variant, offset: 8842, length: 1, content: 蓋, 甲: 義}
+  - {type: variant, offset: 8886, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 8907, length: 1, content: 三, 甲: 文三}
+  - {type: variant, offset: 8913, length: 1, content: 三, 甲: 文三}
+  - {type: variant, offset: 8944, length: 1, content: 境, 甲: 禁}
+  - {type: variant, offset: 8946, length: 1, content: 文, 甲: 文初誓護說法者二誓護化道不絕三誓護聽法者}
+  - {type: variant, offset: 8954, length: 1, content: 解, 甲: 品}
+  - {type: variant, offset: 8956, length: 1, content: 二, 甲: 句文分二}
+  - {type: variant, offset: 8962, length: 1, content: 旄U220n1404_p0471a01P165n1634_p0241a09, 大: ''}
+  - {type: variant, offset: 8968, length: 1, content: 妙, 甲: 妨}
+  - {type: variant, offset: 8973, length: 1, content: 旄U220n1404_p0471a01P165n1634_p0241a09, 大: ''}
+  - {type: variant, offset: 8994, length: 1, content: 陣, 甲: 𭿯}
+  - {type: variant, offset: 9008, length: 1, content: 槐, 甲: 魏}
+  - {type: variant, offset: 9044, length: 1, content: 牒, 甲: 除}
+  - {type: variant, offset: 9150, length: 1, content: 釋, 甲: 經}
+  - {type: variant, offset: 9165, length: 1, content: 三, 甲: 文三}
+  - {type: variant, offset: 9179, length: 1, content: 收U220n1404_p0417b02P165n1634_p0178a02, 大: 牧, 甲: 收}
+  - {type: variant, offset: 9219, length: 1, content: 辨, 甲: 辯}
+  - {type: variant, offset: 9229, length: 1, content: 四, 甲: 文四}
+  - {type: variant, offset: 9253, length: 1, content: 切, 甲: ''}
+  - {type: variant, offset: 9423, length: 2, content: 事用, 甲: 用事}
+  - {type: variant, offset: 9444, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 9445, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 9468, length: 1, content: 銷, 甲: 消}
+  - {type: variant, offset: 9504, length: 1, content: 漸, 甲: 慚}
+  - {type: variant, offset: 9575, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 9700, length: 1, content: 二, 甲: 文二}
+  - {type: variant, offset: 9717, length: 1, content: 伐U220n1404_p0392a01P165n1634_p0147b04, 大: 代, 甲: 伐}
+  - {type: variant, offset: 9954, length: 1, content: 偏U220n1404_p0419a11, 大: 徧, 甲: 偏}
+  - {type: variant, offset: 10166, length: 1, content: 為, 甲: 曰}
+  - {type: variant, offset: 10198, length: 1, content: 令, 甲: 苓}
+  - {type: variant, offset: 10204, length: 1, content: 也, 甲: ''}
+  - {type: variant, offset: 10225, length: 1, content: 三, 甲: 二}
+  - {type: variant, offset: 10380, length: 1, content: 同, 甲: 同初自分二初總明}
+  - {type: variant, offset: 10973, length: 1, content: 雨, 甲: 自}
+  - {type: variant, offset: 11072, length: 1, content: 中, 甲: 十}
+  - {type: variant, offset: 11086, length: 2, content: 多數, 甲: 數多}
+  - {type: variant, offset: 11104, length: 1, content: 無, 甲: 不}
+  - {type: variant, offset: 11113, length: 1, content: 香U220n1404_p0422a08P165n1634_p0183b06, 大: 者, 甲: 香}
+  - {type: variant, offset: 11116, length: 1, content: 味, 甲: 空}
+  - {type: variant, offset: 11121, length: 1, content: 空, 甲: 味}
+  - {type: variant, offset: 11217, length: 1, content: 含U220n1404_p0422b02, 大: 舍, 甲: 含}
+  - {type: variant, offset: 11459, length: 1, content: 二, 甲: 三}
+  - {type: variant, offset: 11471, length: 1, content: 淨, 甲: 淨宜在精詳}
+  - {type: variant, offset: 11488, length: 1, content: 釋, 甲: 識}
+  - {type: variant, offset: 12077, length: 1, content: 雖, 甲: 相}
+  - {type: variant, offset: 12112, length: 1, content: 住U220n1404_p0424b06P165n1634_p0186b04, 大: 往, 甲: 住}
+  - {type: variant, offset: 12198, length: 1, content: 一, 甲: 二}
+  body: []
+  back: []
+hash: sha256:803cd56f20e766ef7db9df9eb255af3228fd2f56e45244b6a82e8351d3341238

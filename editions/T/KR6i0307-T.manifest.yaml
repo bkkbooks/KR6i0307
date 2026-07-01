@@ -1,0 +1,170 @@
+canonical_identifier: bkk:krp/KR6i0307/T/v1
+canonical_location: https://kanripo.org/bkk/KR6i0307/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金光明經文句記
+  identifiers:
+    krp: KR6i0307
+    cbeta: T39n1786
+    cbeta_old_id: T39n1786
+    authorityid: CA0001785
+    json_key: T1786
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T39/T39n1786.xml
+    old_id: T39n1786
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0307_000-T.yaml, hash: 'sha256:0b8e2bfaf3450d9bae8095e5fefd67f5f1da4ba0ef301e714a3f9244b96bd1c3'}
+  - {seq: 2, filename: KR6i0307_002-T.yaml, hash: 'sha256:f3a268df75c27277c9d424504cdc6887be1bd3637d5ce1ae2e49e0813ac7a7cf'}
+  - {seq: 3, filename: KR6i0307_003-T.yaml, hash: 'sha256:075f9ebb1a1d887dfd50f79b599beda0ba2df48ee9f32da8fffaa93412d66b65'}
+  - {seq: 4, filename: KR6i0307_004-T.yaml, hash: 'sha256:6b75feb2bfe2ca31ac930f696a096479eb04c8eafe7cea6aa32728acf42d836d'}
+  - {seq: 5, filename: KR6i0307_005-T.yaml, hash: 'sha256:b2b97eb19961e43223c072efb44031a1fcd3e3e4d439ea92d9d099d059c4a79f'}
+  - {seq: 6, filename: KR6i0307_006-T.yaml, hash: 'sha256:877b489f355ad2cfa15029e4acb66d31183942b6d910001cbed9bb81b74d5b4a'}
+  - {seq: 7, filename: KR6i0307_007-T.yaml, hash: 'sha256:2226d89dba918180a3e4723acf3f8e86e1112503d2b57a3f6d0efcfaaed4434d'}
+  - {seq: 8, filename: KR6i0307_008-T.yaml, hash: 'sha256:9b9d133e0bf66b903b39ff5f62e93518457a68cf1350ef7a37ef5bcf7ca7f61e'}
+  - {seq: 9, filename: KR6i0307_009-T.yaml, hash: 'sha256:d1e708984b7e7ec88a2c155794236cecd066df1935f37fe4cd6896ce6e4c12f8'}
+  - {seq: 10, filename: KR6i0307_010-T.yaml, hash: 'sha256:68e27b361994e7e80de9a43e415173dcaefeab818c69ccbc4d04566c1f35e744'}
+  - {seq: 11, filename: KR6i0307_011-T.yaml, hash: 'sha256:029d3bf84521f31d5e3d9f90b7cf7acf54c55ffdae61fc5b6a72daacbc47f32e'}
+  - {seq: 12, filename: KR6i0307_012-T.yaml, hash: 'sha256:4e26b266a806ad78ecaeb801c0c00dabdf221f64af141c7fdd37004034eaf37c'}
+  - {seq: 13, filename: KR6i0307_013-T.yaml, hash: 'sha256:848791a40cafad85a727e80f376c0f4ea2304c195f7671e7bdd6f174741c9300'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6i0307_000-T.markers.yaml, hash: 'sha256:18bfdfdf3be313426bd89e8687858be5e0955a638837bf4c2a5c24fd44d259b5'}
+  - {seq: 2, role: markers, filename: assets/KR6i0307_002-T.markers.yaml, hash: 'sha256:f5e78a7343514b92ed895bac918b072da149e46124767ef14f79f5cfc39a2d2f'}
+  - {seq: 3, role: markers, filename: assets/KR6i0307_003-T.markers.yaml, hash: 'sha256:c3ffe3d8f6cff7cbabfdfb7497fcba3d915a9a75957d6af6831c861de0ca7dc0'}
+  - {seq: 4, role: markers, filename: assets/KR6i0307_004-T.markers.yaml, hash: 'sha256:6db11097122acc4a5597023efaaf7e4e209cbad6957c4b70fdd0a35573bf340b'}
+  - {seq: 5, role: markers, filename: assets/KR6i0307_005-T.markers.yaml, hash: 'sha256:c9f3ce842cedf871733e2a08dd07ac63ec146efaad115158e0cda9b30de02998'}
+  - {seq: 6, role: markers, filename: assets/KR6i0307_006-T.markers.yaml, hash: 'sha256:befc662249dff1d1e0861caeaa06e8e87ad421edb0274aacbc5ee4a7652d66c6'}
+  - {seq: 7, role: markers, filename: assets/KR6i0307_007-T.markers.yaml, hash: 'sha256:51a09e65d2e2e6f2eba603b0a1bdffa460e13cde248b8efd1e98c636c9d223de'}
+  - {seq: 8, role: markers, filename: assets/KR6i0307_008-T.markers.yaml, hash: 'sha256:79f40a5f518557883d9bdd53ad8099cd06328cb2f8cce417ea0a7fdd2e0c1099'}
+  - {seq: 9, role: markers, filename: assets/KR6i0307_009-T.markers.yaml, hash: 'sha256:305ab573ae479e8f092290654a86f7e5754751112f13d6ffacb25527c8f7c40d'}
+  - {seq: 10, role: markers, filename: assets/KR6i0307_010-T.markers.yaml, hash: 'sha256:614ce62cf1c3b16661a1f8eeceda2d488a7d0aeb7f3eacd62fc05f90d0be2212'}
+  - {seq: 11, role: markers, filename: assets/KR6i0307_011-T.markers.yaml, hash: 'sha256:7921ce7fc30c27adb53af4530ab71c917358a120488c8ba3ae1630fc777edb34'}
+  - {seq: 12, role: markers, filename: assets/KR6i0307_012-T.markers.yaml, hash: 'sha256:5e3cac8864c9fb35c3c8f35294c0e01cdf5077b68cde8af40759f22424b72500'}
+  - {seq: 13, role: markers, filename: assets/KR6i0307_013-T.markers.yaml, hash: 'sha256:555f455b3084f6237dbba76b48edb46b615da68b891ab1059a38015d231bec36'}
+table_of_contents:
+- ref:
+    seq: 2
+    marker_id: KR6i0307_T_001a-juan-start
+    span:
+    - body
+    - 0
+    - 8972
+  label: 金光明經文句記卷第一上
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6i0307_T_001b-juan-start
+    span:
+    - body
+    - 0
+    - 9946
+  label: 金光明經文句記卷第一下
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6i0307_T_002a-juan-start
+    span:
+    - body
+    - 0
+    - 9236
+  label: 金光明經文句記卷第二上
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6i0307_T_002b-juan-start
+    span:
+    - body
+    - 0
+    - 10233
+  label: 金光明經文句記卷第二下
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6i0307_T_003a-juan-start
+    span:
+    - body
+    - 0
+    - 10295
+  label: 金光明經文句記卷第三上
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6i0307_T_003b-juan-start
+    span:
+    - body
+    - 0
+    - 12287
+  label: 金光明經文句記卷第三下
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6i0307_T_004a-juan-start
+    span:
+    - body
+    - 0
+    - 8526
+  label: 金光明經文句記卷第四上
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6i0307_T_004b-juan-start
+    span:
+    - body
+    - 0
+    - 9725
+  label: 金光明經文句記卷第四下
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6i0307_T_005a-juan-start
+    span:
+    - body
+    - 0
+    - 10205
+  label: 金光明經文句記卷第五上
+  type: juan
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6i0307_T_005b-juan-start
+    span:
+    - body
+    - 0
+    - 6722
+  label: 金光明經文句記卷第五下
+  type: juan
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6i0307_T_006a-juan-start
+    span:
+    - body
+    - 0
+    - 7655
+  label: 金光明經文句記卷第六上
+  type: juan
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6i0307_T_006b-juan-start
+    span:
+    - body
+    - 0
+    - 7370
+  label: 金光明經文句記卷第六下
+  type: juan
+  level: 1
+hash: sha256:ff32dff745c7e25f2ac0c39c971a2dea2f4a656f97ed6f8124632ec9dddb11a1
